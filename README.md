@@ -17,12 +17,13 @@ FinGuard AI is a simulated banking application risk dashboard for hackathon demo
 
 ## Start the ready-made demo on Windows
 
-1. Open the `finguard-ai` project folder.
-2. Double-click `start-demo.cmd`.
-3. Leave the terminal window open. In your browser, visit **http://127.0.0.1:8000**.
-4. To stop the demo, click the terminal window and press **Ctrl+C**.
+1. Open the `finguard-ai` project folder in a terminal.
+2. If this is a fresh clone, run `npm install`, then `npm run build` once. This creates the local `dist/` files used by the shortcut.
+3. Double-click `start-demo.cmd`.
+4. Leave the terminal window open. In your browser, visit **http://127.0.0.1:8000**.
+5. To stop the demo, click the terminal window and press **Ctrl+C**.
 
-This starts the already-built frontend. It does not need npm or an internet connection, but Node.js must be installed and available as the `node` command.
+After the build is ready, the shortcut serves the frontend without needing npm or an internet connection. Node.js must be installed and available as the `node` command.
 
 ## Install dependencies and run the development version
 
